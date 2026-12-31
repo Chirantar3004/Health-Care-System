@@ -4,15 +4,15 @@ the network of people, institutions, funding, and policies working maintain heal
 Chirantar Adsul
 Nikhil Bhagat
 Gaurav Nevase
-#Tools Used
+# Tools Used
 -GitHub
 -Agile Board
 -Markdown
-#Branching Strategy
+# Branching Strategy
 -main:stable code
 -feature branches:individual feature
-
-Sr. No. Stakeholder Role and Responsibility
+# Stakeholder Role and Responsibility
+Sr. No.
 1 Admin :-
           Manages the entire system, users and records.
 2 Doctor :-
