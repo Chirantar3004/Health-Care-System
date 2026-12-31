@@ -12,14 +12,13 @@ Gaurav Nevase
 -main:stable code
 -feature branches:individual feature
 # Stakeholder Role and Responsibility
-Sr. No.
-1 Admin :-
+* 1 Admin :-
           Manages the entire system, users and records.
-2 Doctor :-
+* 2 Doctor :-
           Checks patient details, provides prescriptions and manages appointments.
-3 Patient :- 
+* 3 Patient :- 
            Books appointments and views medical reports.
-4 Nurse :- 
+* 4 Nurse :- 
          Monitors patients and assists doctors.
-5 Receptionist :- 
+* 5 Receptionist :- 
                 Registers patients and manages appointments.
