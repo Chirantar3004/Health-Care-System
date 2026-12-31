@@ -1,16 +1,19 @@
 # Health-Care-System
-the network of people, institutions, funding, and policies working maintain health of a population
+* the network of people
+* institutions
+* funding
+* policies working maintain health of a population
 # Team member
-Chirantar Adsul
-Nikhil Bhagat
-Gaurav Nevase
+* Chirantar Adsul
+* Nikhil Bhagat
+* Gaurav Nevase
 # Tools Used
--GitHub
--Agile Board
--Markdown
+* -GitHub
+* -Agile Board
+* -Markdown
 # Branching Strategy
--main:stable code
--feature branches:individual feature
+* -main:stable code
+* -feature branches:individual feature
 # Stakeholder Role and Responsibility
 * 1 Admin :-
           Manages the entire system, users and records.
